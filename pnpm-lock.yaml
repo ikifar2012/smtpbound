@@ -15,8 +15,8 @@ importers:
         specifier: ^17.4.2
         version: 17.4.2
       mailparser:
-        specifier: ^3.15.13
-        version: 3.15.13
+        specifier: ^3.15.14
+        version: 3.15.14
       smtp-server:
         specifier: ^3.23.3
         version: 3.23.3
@@ -694,12 +694,16 @@ packages:
   linkify-it@6.1.2:
     resolution: {integrity: sha512-cSnsAHdN6l53Dnq8OWZhivjOtShE/c39QDt891RYmA8KLN9Wt8szHE63V8Z7b2tTADnFnp5/i/Y07DHRzEUnTQ==}
 
-  mailparser@3.15.13:
-    resolution: {integrity: sha512-2l88zaqoP5qyUaIgJsqRaChfTAbvCqDqUbr0/JLrH3jm2/m0ZwDOaUpcabdhCSMYWAZtU/hQmvU3q/pLwxYTaQ==}
+  mailparser@3.15.14:
+    resolution: {integrity: sha512-HiqN0bZdh+dSjcPOMImLMGlQW5YwPT2aXTAZzrY1pJzu+1S5VawHEkunnwz3hzW0BxfrTxrecbj5BgnphyQ2Og==}
     engines: {node: '>=20.0.0'}
 
   nodemailer@11.3.0:
     resolution: {integrity: sha512-00pNn/8K3BI7rff7NzXkxNfzZ5c9mjqgsgQ0nzRzTE9IvrZgTwxWwrB8SRTdKnsH+vtmcQIRo2e9f+xlx088jA==}
+    engines: {node: '>=20.0.0'}
+
+  nodemailer@11.4.0:
+    resolution: {integrity: sha512-QBKGdTjfrPZQaqVYiq8fORsH4/kDb3gSoYtARkD0RPTP51OXm1eZdWW1lBapbTpHWq5vQrrL7vj60O3fYZzUSw==}
     engines: {node: '>=20.0.0'}
 
   punycode.js@2.3.1:
@@ -1496,7 +1500,7 @@ snapshots:
 
   '@types/mailparser@3.10.0':
     dependencies:
-      mailparser: 3.15.13
+      mailparser: 3.15.14
 
   '@types/node@24.19.5':
     dependencies:
@@ -1648,17 +1652,19 @@ snapshots:
     dependencies:
       uc.micro: 3.0.0
 
-  mailparser@3.15.13:
+  mailparser@3.15.14:
     dependencies:
       '@zone-eu/mailsplit': 5.4.33
       he: 1.2.0
       libmime: 5.6.5
       linkify-it: 6.1.2
-      nodemailer: 11.3.0
+      nodemailer: 11.4.0
       punycode.js: 2.3.1
       tlds: 1.261.0
 
   nodemailer@11.3.0: {}
+
+  nodemailer@11.4.0: {}
 
   punycode.js@2.3.1: {}
 
