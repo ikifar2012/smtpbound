@@ -18,8 +18,8 @@ importers:
         specifier: ^3.15.13
         version: 3.15.13
       smtp-server:
-        specifier: ^3.23.1
-        version: 3.23.1
+        specifier: ^3.23.3
+        version: 3.23.3
     devDependencies:
       '@types/mailparser':
         specifier: ^3.10.0
@@ -698,10 +698,6 @@ packages:
     resolution: {integrity: sha512-2l88zaqoP5qyUaIgJsqRaChfTAbvCqDqUbr0/JLrH3jm2/m0ZwDOaUpcabdhCSMYWAZtU/hQmvU3q/pLwxYTaQ==}
     engines: {node: '>=20.0.0'}
 
-  nodemailer@11.1.0:
-    resolution: {integrity: sha512-Bg69Z1Pb+k6fYoeoyJsNLmRWflW+sINpDq8+Ad5QDyEOT32qk/NpH6elDIqkrcEe7PHLrlRN+RJZp6z0nDFN0w==}
-    engines: {node: '>=20.0.0'}
-
   nodemailer@11.3.0:
     resolution: {integrity: sha512-00pNn/8K3BI7rff7NzXkxNfzZ5c9mjqgsgQ0nzRzTE9IvrZgTwxWwrB8SRTdKnsH+vtmcQIRo2e9f+xlx088jA==}
     engines: {node: '>=20.0.0'}
@@ -725,8 +721,8 @@ packages:
   scheduler@0.27.0:
     resolution: {integrity: sha512-eNv+WrVbKu1f3vbYJT/xtiF5syA5HPIMtf9IgY/nKg0sWqzAUEvqY/xm7OcZc/qafLx/iO9FgOmeSAp4v5ti/Q==}
 
-  smtp-server@3.23.1:
-    resolution: {integrity: sha512-6Y/fYd3ijO+d3+3/ac2MK8pXhYz6w8J3Q5IAHzxuydfzBsaWp+1pNKFqq4urjcWPvg8uMhuA2zhQF0vpgARs0w==}
+  smtp-server@3.23.3:
+    resolution: {integrity: sha512-UneDSskdE3hQevV9r2roT0jkrko6Snh+kSrHkrwdtlHVj7g44QTsSMjwnfaLtNWQH6yqC3Xp70O2uKhPzbJ4dg==}
     engines: {node: '>=20.0.0'}
 
   strnum@2.1.1:
@@ -1662,8 +1658,6 @@ snapshots:
       punycode.js: 2.3.1
       tlds: 1.261.0
 
-  nodemailer@11.1.0: {}
-
   nodemailer@11.3.0: {}
 
   punycode.js@2.3.1: {}
@@ -1679,9 +1673,9 @@ snapshots:
 
   scheduler@0.27.0: {}
 
-  smtp-server@3.23.1:
+  smtp-server@3.23.3:
     dependencies:
-      nodemailer: 11.1.0
+      nodemailer: 11.3.0
       punycode.js: 2.3.1
 
   strnum@2.1.1: {}
